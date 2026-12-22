@@ -1,0 +1,5 @@
+:root { color-scheme: dark; }
+body { margin: 0; height: 100vh; overflow: hidden; background: #0c0a10; color: #f2ecea; font: 16px/1.5 system-ui, sans-serif; }
+canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; transform: scaleX(-1); }
+canvas.unmirrored { transform: none; }
+#problem { position: fixed; inset: 40% 0 auto; margin: 0; padding: 0 24px; text-align: center; }

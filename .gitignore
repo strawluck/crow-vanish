@@ -1,0 +1,5 @@
+node_modules/
+crow-vanish.zip
+test/harness/build/
+.DS_Store
+*.log

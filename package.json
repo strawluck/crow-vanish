@@ -1,0 +1,22 @@
+{
+  "name": "crow-vanish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension: hold up a hand sign on a video call and scatter into a flock of 3D crows.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test": "node --test test/*.test.mjs",
+    "harness": "node build.mjs --harness",
+    "icons": "python3 tools/make-icons.py",
+    "sounds": "python3 tools/make-sounds.py",
+    "package": "node tools/package.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "esbuild": "^0.28.2",
+    "onnxruntime-web": "1.18.0"
+  }
+}
