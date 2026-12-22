@@ -2,9 +2,7 @@
 
 **Hold up a ninja hand sign on a video call. Your eyes glow red, the sky turns crimson, and you scatter into a flock of crows. Hold it up again and the crows fly back and rebuild you.**
 
-![Six moments of the effect: glowing eyes, the body fraying under a red sky, crows bursting out, the flock flying off, feathers falling in an empty room, and the crows rebuilding the person](docs/effect.jpg)
-
-*Drawn on a test figure. On your camera, it's you.*
+![Itachi in front of a red moon with crows flying around him, and the words "Leave meetings like ITACHI"](docs/banner.png)
 
 Crow Vanish is a Chrome extension for Google Meet, Microsoft Teams and Zoom. People on the call see the effect live. Everything runs on your own computer, and your video is never uploaded.
 
