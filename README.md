@@ -216,6 +216,7 @@ To open the test page, run `npm run harness`, start a local web server in this f
 - **Inspiration:** the Itachi mode in [VanishCam](https://github.com/Nicovic17/vanish_webcam) by Nicola Auriemma. The code, crow, effects and sound here were made separately.
 - **Foundation:** the camera swap and room handling come from Snap Vanish, an earlier project.
 - **Models and libraries:** Google MediaPipe, Microsoft ONNX Runtime and Picsart MI-GAN. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Banner:** the Itachi picture is fan art with a "Barion" watermark. It isn't covered by the MIT license.
 
 The code is under the [MIT license](LICENSE).
 

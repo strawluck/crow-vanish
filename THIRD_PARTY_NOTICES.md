@@ -13,3 +13,6 @@
 The two soundtracks are adaptations of the crow recordings, so `leave.mp3` and
 `return.mp3` are themselves shared under CC BY-SA 4.0. Everything else written
 for this project is MIT (see LICENSE).
+
+The Itachi picture in `docs/banner.png` is fan art with a "Barion" watermark. It
+isn't covered by the MIT license.
